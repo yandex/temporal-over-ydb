@@ -9,9 +9,9 @@ require (
 	github.com/prometheus/client_golang v1.24.0
 	github.com/spf13/cobra v1.10.2
 	github.com/urfave/cli/v2 v2.27.7
-	github.com/ydb-platform/ydb-go-genproto v0.0.0-20260810122915-65bfd5c4b705
+	github.com/ydb-platform/ydb-go-genproto v0.0.0-20261203151458-31e18c080d07
 	github.com/ydb-platform/ydb-go-sdk-auth-environ v0.5.2
-	github.com/ydb-platform/ydb-go-sdk/v3 v3.156.1
+	github.com/ydb-platform/ydb-go-sdk/v3 v3.158.15
 	go.temporal.io/api v1.53.0
 	go.temporal.io/server v1.29.6
 	go.uber.org/atomic v1.11.0
