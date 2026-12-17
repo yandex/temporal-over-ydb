@@ -27,9 +27,9 @@ require (
 	cloud.google.com/go/auth v0.24.1-0.20261001053825-dbc26066f70a // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.3.0 // indirect
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
-	cloud.google.com/go/iam v1.14.0 // indirect
+	cloud.google.com/go/iam v1.15.1 // indirect
 	cloud.google.com/go/logging v1.20.0 // indirect
-	cloud.google.com/go/longrunning v1.3.0 // indirect
+	cloud.google.com/go/longrunning v1.4.1 // indirect
 	cloud.google.com/go/monitoring v1.30.0 // indirect
 	cloud.google.com/go/storage v1.62.3 // indirect
 	dario.cat/mergo v1.0.2 // indirect
@@ -168,9 +168,9 @@ require (
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.52.0 // indirect
 	google.golang.org/api v0.304.0 // indirect
-	google.golang.org/genproto v0.0.0-20261012220534-4341edf3f941 // indirect
-	google.golang.org/genproto/googleapis/api v0.0.0-20261012220534-4341edf3f941 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261012220534-4341edf3f941 // indirect
+	google.golang.org/genproto v0.0.0-20261026165753-2ffab32bce7e // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20261026165753-2ffab32bce7e // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/validator.v2 v2.0.1 // indirect
@@ -356,4 +356,8 @@ replace github.com/go-resty/resty/v2 => github.com/go-resty/resty/v2 v2.16.3
 
 replace go.opentelemetry.io/otel/log v1.47.0 => go.opentelemetry.io/otel/log v0.19.0
 
-replace google.golang.org/genproto v0.0.0-20261012220534-4341edf3f941 => google.golang.org/genproto v0.0.0-20260319201613-d00831a3d3e7
+replace cloud.google.com/go/iam v1.15.1 => cloud.google.com/go/iam v1.14.0
+
+replace cloud.google.com/go/longrunning v1.4.1 => cloud.google.com/go/longrunning v1.3.0
+
+replace google.golang.org/genproto v0.0.0-20261026165753-2ffab32bce7e => google.golang.org/genproto v0.0.0-20260319201613-d00831a3d3e7
