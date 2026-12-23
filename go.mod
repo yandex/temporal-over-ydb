@@ -1,6 +1,6 @@
 module github.com/yandex/temporal-over-ydb
 
-go 1.27.1
+go 1.27.3
 
 require (
 	github.com/mitchellh/mapstructure v1.5.1-0.20231216201459-8508981c8b6c
@@ -280,7 +280,7 @@ replace k8s.io/kube-proxy => k8s.io/kube-proxy v0.26.1
 
 replace k8s.io/kube-scheduler => k8s.io/kube-scheduler v0.26.1
 
-replace k8s.io/kubelet => k8s.io/kubelet v0.26.1
+replace k8s.io/kubelet => k8s.io/kubelet v0.36.3
 
 replace k8s.io/legacy-cloud-providers => k8s.io/legacy-cloud-providers v0.26.1
 
