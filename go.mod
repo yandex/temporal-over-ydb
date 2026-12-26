@@ -316,9 +316,13 @@ replace github.com/mattn/go-sqlite3 => github.com/mattn/go-sqlite3 v1.14.24
 
 replace github.com/docker/docker => github.com/docker/docker v28.2.2+incompatible
 
+replace github.com/docker/go-connections v0.7.0 => github.com/docker/go-connections v0.6.0
+
 replace github.com/docker/cli => github.com/docker/cli v25.0.4+incompatible
 
 replace github.com/testcontainers/testcontainers-go => github.com/testcontainers/testcontainers-go v0.32.0
+
+replace github.com/gin-gonic/gin v1.12.0 => github.com/gin-gonic/gin v1.10.1
 
 replace github.com/grpc-ecosystem/go-grpc-middleware/v2 => github.com/grpc-ecosystem/go-grpc-middleware/v2 v2.2.0
 
@@ -337,6 +341,8 @@ replace github.com/stretchr/testify => github.com/stretchr/testify v1.10.0
 replace go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc => go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.60.0
 
 replace github.com/moby/buildkit => github.com/moby/buildkit v0.23.2
+
+replace github.com/moby/sys/user v0.4.1 => github.com/moby/sys/user v0.4.0
 
 replace github.com/google/go-tpm-tools => github.com/google/go-tpm-tools v0.4.2
 
